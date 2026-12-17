@@ -15,4 +15,4 @@ Una página actual por apartado (por ejemplo `cliente-ideal.md`). Si investigas 
 
 Cada página empieza con la cabecera de [`../reglas/reglas-de-la-casa.md`](../reglas/reglas-de-la-casa.md): estado, quién la aprobó, próxima revisión y fuentes.
 
-Mira [`../ejemplo/nubeturnos/cerebro/`](../ejemplo/nubeturnos/cerebro/) para ver cada apartado relleno.
+Cada carpeta trae ya su página con la forma que debe tener y `Estado: pendiente`. Rellénala en su sitio: no hace falta crear archivos nuevos.

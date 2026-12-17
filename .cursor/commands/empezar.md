@@ -1,11 +1,11 @@
 Es la primera vez que uso este repositorio. Ayúdame a ponerlo en marcha.
 
-1. Lee CLAUDE.md, reglas/reglas-de-la-casa.md, cerebro/LEEME.md y
-   ejemplo/nubeturnos/LEEME.md. Explícame en cinco líneas cómo
+1. Lee CLAUDE.md, reglas/reglas-de-la-casa.md, y cerebro/LEEME.md.
+   Explícame en cinco líneas cómo
    funciona el repo y en qué orden se rellena el cerebro.
 
-2. Rellenemos juntos cerebro/empresa/empresa.md con la forma de
-   ejemplo/nubeturnos/cerebro/empresa.md. Hazme las preguntas de una
+2. Rellenemos juntos cerebro/empresa/empresa.md respetando la
+   forma que ya trae la plantilla. Hazme las preguntas de una
    en una: qué vendemos, a quién, en qué fase estamos (con cifras si
    las tengo), el objetivo del año y los límites (lo que no se hace).
 

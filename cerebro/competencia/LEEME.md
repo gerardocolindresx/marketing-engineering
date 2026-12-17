@@ -20,4 +20,4 @@ Si investigas un competidor a fondo, guárdalo aparte: `2026-12-competidor-nombr
 **Está lista cuando** la lista está aprobada y los principales tienen fecha de revisión (cada tres meses).
 
 Comando para rellenarla: `/competencia` (o el prompt [`../../prompts/02-competencia.md`](../../prompts/02-competencia.md))
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/competencia.md`](../../ejemplo/nubeturnos/cerebro/competencia.md)
+Plantilla para rellenar: [`competencia.md`](competencia.md). Empieza con `Estado: pendiente`.

@@ -13,4 +13,4 @@ La empresa en cinco líneas: qué vende, a quién, en qué fase está, cuál es 
 
 **Está lista cuando** cabe en una pantalla y dirección la ha aprobado.
 
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/empresa.md`](../../ejemplo/nubeturnos/cerebro/empresa.md)
+Plantilla para rellenar: [`empresa.md`](empresa.md). Empieza con `Estado: pendiente`.

@@ -2,7 +2,7 @@ Vamos a rellenar cerebro/competencia/competencia.md.
 
 Antes de empezar, lee CLAUDE.md, reglas/reglas-de-la-casa.md,
 cerebro/competencia/LEEME.md, cerebro/empresa/, cerebro/cliente-ideal/
-y el ejemplo ejemplo/nubeturnos/cerebro/competencia.md (solo la forma).
+y la plantilla cerebro/competencia/competencia.md (respeta su forma).
 
 Hazlo en dos fases y espera mi aprobación entre una y otra:
 

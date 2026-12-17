@@ -14,4 +14,4 @@ Lo que dices, con tope para que no crezca sin control.
 
 **Está lista cuando** cada pilar enlaza con su capacidad en `posicionamiento/` y las objeciones salen de ventas reales, no de la imaginación del equipo.
 
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/mensajes.md`](../../ejemplo/nubeturnos/cerebro/mensajes.md)
+Plantilla para rellenar: [`mensajes.md`](mensajes.md). Empieza con `Estado: pendiente`.

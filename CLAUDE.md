@@ -7,7 +7,7 @@ Es el espacio de marketing y growth de una sola empresa. Lee este archivo primer
 ## Antes de escribir nada
 
 1. Lee lo que toque de `cerebro/`: como mínimo `empresa/`, `cliente-ideal/`, `posicionamiento/` y `mensajes/`, y además `voz/` para todo lo que se publique.
-2. Si un apartado que necesitas está vacío o dice `Estado: pendiente`, dilo y ofrece ayudar a rellenarlo con la forma de `ejemplo/nubeturnos/`. No inventes lo que falta.
+2. Si un apartado que necesitas está vacío o dice `Estado: pendiente`, dilo y ofrece ayudar a rellenarlo siguiendo la forma de la plantilla que ya hay en esa carpeta. No inventes lo que falta.
 3. Si dos páginas del cerebro se contradicen, avisa antes de seguir. No elijas tú cuál vale.
 4. Guarda el trabajo en `trabajo/<canal>/` con el nombre `AAAA-MM-tema.md`, por ejemplo `2027-01-plan-lanzamiento.md`.
 
@@ -25,4 +25,3 @@ Es el espacio de marketing y growth de una sola empresa. Lee este archivo primer
 - `trabajo/`: lo que se produce
 - `reglas/`: las reglas de la casa
 - `prompts/` y `.claude/commands/`: prompts y comandos (/empezar, /cliente-ideal, /competencia, /revisar-cerebro) para rellenar y revisar el cerebro
-- `ejemplo/nubeturnos/`: un ejemplo relleno. Copia su forma, nunca sus datos

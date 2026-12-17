@@ -12,4 +12,4 @@ Cómo suenas. Claude la usa en todo lo que se publica.
 
 **Está lista cuando** alguien que no te conoce puede reescribir un texto con tu voz solo con esta página.
 
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/voz.md`](../../ejemplo/nubeturnos/cerebro/voz.md)
+Plantilla para rellenar: [`voz.md`](voz.md). Empieza con `Estado: pendiente`.

@@ -21,4 +21,4 @@ A quién vendes de verdad, por qué compra y a quién no conviene venderle.
 **Está listo cuando** cada criterio se puede buscar en una herramienta (si no se puede, se propone una señal que lo sustituya) y una persona lo ha aprobado.
 
 Comando para rellenarlo: `/cliente-ideal` (o el prompt [`../../prompts/01-cliente-ideal.md`](../../prompts/01-cliente-ideal.md))
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/cliente-ideal.md`](../../ejemplo/nubeturnos/cerebro/cliente-ideal.md)
+Plantilla para rellenar: [`cliente-ideal.md`](cliente-ideal.md). Empieza con `Estado: pendiente`.

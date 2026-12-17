@@ -48,7 +48,6 @@ marketing-engineering/
 │                  outbound, ventas y lanzamientos
 ├── reglas/        las tres reglas de la casa
 ├── prompts/       los mismos comandos, para pegar en cualquier chat de Claude
-├── ejemplo/       Nubeturnos, una empresa inventada ya rellena. Léela y bórrala
 ├── CLAUDE.md      instrucciones para Claude Code
 ├── AGENTS.md      las mismas, para Codex, Cursor y Grok Build
 ├── .claude/commands/   /empezar, /cliente-ideal, /competencia, /revisar-cerebro
@@ -56,6 +55,12 @@ marketing-engineering/
 ```
 
 **La idea:** `cerebro/` se escribe una vez y se mantiene al día. `trabajo/` es donde se produce. Como Claude lee el cerebro antes de escribir, todo sale con el mismo criterio.
+
+Cada apartado de `cerebro/` trae ya su página vacía, con la forma que debe tener y `Estado: pendiente`. Se rellena en su sitio.
+
+### Tutorial paso a paso
+
+La guía completa, rellenando el cerebro de una empresa real como ejemplo, está en mi Substack: [ENLACE AL POST]. Vídeo en YouTube: próximamente.
 
 ### Los comandos
 
@@ -86,7 +91,7 @@ Este repo es la estructura y el método. Rellenarlo con lo que de verdad pasa en
 
 | | Esta plantilla | Conmigo |
 | --- | :---: | :---: |
-| Los seis apartados, las reglas, el ejemplo y los comandos | ✓ | ✓ |
+| Los seis apartados con su plantilla, las reglas y los comandos | ✓ | ✓ |
 | Cerebro completo: producto, precios, canales, objetivos, ganado y perdido | | ✓ |
 | Cliente ideal sacado de tu CRM y tu facturación, no solo de lo que cree el equipo | | ✓ |
 | Agentes que leen el cerebro y preparan outbound, contenido y lanzamientos | | ✓ |

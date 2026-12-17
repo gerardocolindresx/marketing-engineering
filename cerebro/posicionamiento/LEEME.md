@@ -15,4 +15,4 @@ Una página de decisiones, no de ideas: contra qué te comparas, en qué eres di
 
 **Está lista cuando** cada capacidad tiene su prueba, la aprueba una persona que no la ha escrito y cabe en una página.
 
-Ejemplo relleno: [`../../ejemplo/nubeturnos/cerebro/posicionamiento.md`](../../ejemplo/nubeturnos/cerebro/posicionamiento.md)
+Plantilla para rellenar: [`posicionamiento.md`](posicionamiento.md). Empieza con `Estado: pendiente`.

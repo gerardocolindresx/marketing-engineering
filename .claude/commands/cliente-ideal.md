@@ -5,8 +5,8 @@ description: Rellena el apartado de cliente ideal del cerebro, paso a paso
 Vamos a rellenar cerebro/cliente-ideal/cliente-ideal.md.
 
 Antes de empezar, lee CLAUDE.md, reglas/reglas-de-la-casa.md,
-cerebro/cliente-ideal/LEEME.md, cerebro/empresa/ y el ejemplo
-ejemplo/nubeturnos/cerebro/cliente-ideal.md (solo para ver la forma).
+cerebro/cliente-ideal/LEEME.md, cerebro/empresa/ y
+la plantilla cerebro/cliente-ideal/cliente-ideal.md (respeta su forma).
 
 Hazlo en tres pasos y espera mi respuesta entre uno y otro:
 
