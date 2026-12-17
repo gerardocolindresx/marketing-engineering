@@ -1,6 +1,6 @@
 # Cómo trabajar en este repositorio
 
-> Este archivo es para Codex, Cursor y otros asistentes que leen `AGENTS.md`. Dice lo mismo que `CLAUDE.md`: si cambias uno, cambia el otro.
+> Este archivo es para Codex, Cursor, Grok Build y otros asistentes que leen `AGENTS.md`. Dice lo mismo que `CLAUDE.md`: si cambias uno, cambia el otro.
 
 Es el espacio de marketing y growth de una sola empresa. Lee este archivo primero.
 
@@ -24,5 +24,5 @@ Es el espacio de marketing y growth de una sola empresa. Lee este archivo primer
 - `cerebro/`: lo que es verdad sobre la empresa
 - `trabajo/`: lo que se produce
 - `reglas/`: las reglas de la casa
-- `prompts/`: prompts para rellenar y revisar el cerebro. En Cursor son también comandos (`.cursor/commands/`): /empezar, /cliente-ideal, /competencia y /revisar-cerebro. En Codex, pide "usa el prompt de prompts/01-cliente-ideal.md".
+- `prompts/`: prompts para rellenar y revisar el cerebro. En Cursor son también comandos (`.cursor/commands/`): /empezar, /cliente-ideal, /competencia y /revisar-cerebro. En Codex o Grok Build, pide "usa el prompt de prompts/01-cliente-ideal.md".
 - `ejemplo/nubeturnos/`: un ejemplo relleno. Copia su forma, nunca sus datos

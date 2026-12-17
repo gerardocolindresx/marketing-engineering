@@ -1,6 +1,6 @@
 # Cómo trabajar en este repositorio
 
-> `AGENTS.md` dice lo mismo para Codex y Cursor: si cambias uno, cambia el otro.
+> `AGENTS.md` dice lo mismo para Codex, Cursor y Grok Build: si cambias uno, cambia el otro.
 
 Es el espacio de marketing y growth de una sola empresa. Lee este archivo primero.
 

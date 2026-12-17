@@ -6,7 +6,7 @@
 
 Este repo lo arregla. Es la estructura que le da a Claude el contexto de tu empresa **antes** de que escriba nada: lo rellenas una vez, lo mantienes vivo y, a partir de ahí, todo lo que sale suena a la misma empresa y dice lo mismo.
 
-En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **Claude Code, Codex y Cursor**. No hace falta saber programar.
+En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **Claude Code, Codex, Cursor y Grok Build**. No hace falta saber programar.
 
 **[→ Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)** &nbsp;·&nbsp; **[Hablar conmigo (30 min)](https://calendly.com/gerardocolindres/product-marketing)**
 
@@ -23,7 +23,7 @@ En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **C
 
 ## Instálalo en un minuto
 
-**Opción A · Con GitHub (recomendada).** Pulsa **[Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)**, créalo como repositorio **privado** y ábrelo en Claude Code, Codex o Cursor. O desde la terminal:
+**Opción A · Con GitHub (recomendada).** Pulsa **[Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)**, créalo como repositorio **privado** y ábrelo en Claude Code, Codex, Cursor o Grok Build. O desde la terminal:
 
 ```bash
 gh repo create mi-marketing --template gerardocolindresx/marketing-engineering --private --clone
@@ -34,7 +34,7 @@ cd mi-marketing && claude
 
 **Opción C · En un Proyecto de claude.ai.** Crea un Proyecto, sube `CLAUDE.md`, `reglas/` y `cerebro/` como conocimiento del proyecto, y pega los prompts de `prompts/` cuando los necesites.
 
-Después, escribe **`/empezar`** (en Claude Code o Cursor). En Codex, pide: *"Sigue el prompt de `.claude/commands/empezar.md`"*.
+Después, escribe **`/empezar`** (en Claude Code o Cursor). En Codex o Grok Build, pide: *"Sigue el prompt de `.claude/commands/empezar.md`"*.
 
 ---
 
@@ -50,7 +50,7 @@ marketing-engineering/
 ├── prompts/       los mismos comandos, para pegar en cualquier chat de Claude
 ├── ejemplo/       Nubeturnos, una empresa inventada ya rellena. Léela y bórrala
 ├── CLAUDE.md      instrucciones para Claude Code
-├── AGENTS.md      las mismas, para Codex y Cursor
+├── AGENTS.md      las mismas, para Codex, Cursor y Grok Build
 ├── .claude/commands/   /empezar, /cliente-ideal, /competencia, /revisar-cerebro
 └── .cursor/commands/   los mismos comandos, en Cursor
 ```
