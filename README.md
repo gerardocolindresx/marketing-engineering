@@ -6,7 +6,7 @@
 
 Este repo lo arregla. Es la estructura que le da a Claude el contexto de tu empresa **antes** de que escriba nada: lo rellenas una vez, lo mantienes vivo y, a partir de ahí, todo lo que sale suena a la misma empresa y dice lo mismo.
 
-En español, pensado para SaaS B2B de España y Latinoamérica. No hace falta saber programar.
+En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **Claude Code, Codex y Cursor**. No hace falta saber programar.
 
 **[→ Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)** &nbsp;·&nbsp; **[Hablar conmigo (30 min)](https://calendly.com/gerardocolindres/product-marketing)**
 
@@ -17,13 +17,13 @@ En español, pensado para SaaS B2B de España y Latinoamérica. No hace falta sa
 - **Contexto que no se pierde.** Cliente ideal, competencia, posicionamiento, mensajes y voz en seis páginas que Claude lee siempre primero.
 - **Nada inventado.** Una regla de la casa obliga a poner la fuente de cada dato y a marcar lo supuesto como `[INFERIDO]`. Se acabaron las cifras que nadie sabe de dónde salen.
 - **Criterio, no solo carpetas.** Cada apartado dice qué va dentro y cuándo está listo. Por ejemplo: el cliente ideal compara lo que cree el equipo con lo que dicen tus datos, y la competencia incluye siempre "no hacer nada".
-- **Comandos listos.** Escribe `/empezar` en Claude Code y te guía para rellenar tu cerebro, pregunta a pregunta.
+- **Comandos listos.** Escribe `/empezar` en Claude Code o Cursor y te guía para rellenar tu cerebro, pregunta a pregunta.
 
 ---
 
 ## Instálalo en un minuto
 
-**Opción A · Con GitHub (recomendada).** Pulsa **[Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)**, créalo como repositorio **privado** y ábrelo en Claude Code. O desde la terminal:
+**Opción A · Con GitHub (recomendada).** Pulsa **[Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)**, créalo como repositorio **privado** y ábrelo en Claude Code, Codex o Cursor. O desde la terminal:
 
 ```bash
 gh repo create mi-marketing --template gerardocolindresx/marketing-engineering --private --clone
@@ -34,7 +34,7 @@ cd mi-marketing && claude
 
 **Opción C · En un Proyecto de claude.ai.** Crea un Proyecto, sube `CLAUDE.md`, `reglas/` y `cerebro/` como conocimiento del proyecto, y pega los prompts de `prompts/` cuando los necesites.
 
-Después, escribe **`/empezar`**.
+Después, escribe **`/empezar`** (en Claude Code o Cursor). En Codex, pide: *"Sigue el prompt de `.claude/commands/empezar.md`"*.
 
 ---
 
@@ -49,8 +49,10 @@ marketing-engineering/
 ├── reglas/        las tres reglas de la casa
 ├── prompts/       los mismos comandos, para pegar en cualquier chat de Claude
 ├── ejemplo/       Nubeturnos, una empresa inventada ya rellena. Léela y bórrala
-└── .claude/
-    └── commands/  /empezar, /cliente-ideal, /competencia, /revisar-cerebro
+├── CLAUDE.md      instrucciones para Claude Code
+├── AGENTS.md      las mismas, para Codex y Cursor
+├── .claude/commands/   /empezar, /cliente-ideal, /competencia, /revisar-cerebro
+└── .cursor/commands/   los mismos comandos, en Cursor
 ```
 
 **La idea:** `cerebro/` se escribe una vez y se mantiene al día. `trabajo/` es donde se produce. Como Claude lee el cerebro antes de escribir, todo sale con el mismo criterio.
