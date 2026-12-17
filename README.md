@@ -80,9 +80,9 @@ Completas en [`reglas/reglas-de-la-casa.md`](reglas/reglas-de-la-casa.md).
 
 ## La plantilla es gratis. Montarlo con tus datos reales es lo que hago yo.
 
-Este repo es la estructura y el método. Rellenarlo con lo que de verdad pasa en tu empresa (CRM, facturación, llamadas, reseñas) y ponerlo a trabajar en un lanzamiento real es otra cosa. Eso es lo que hago con **Athenas**, mi sistema de growth para SaaS B2B:
+Este repo es la estructura y el método. Rellenarlo con lo que de verdad pasa en tu empresa (CRM, facturación, llamadas, reseñas) y ponerlo a trabajar en un lanzamiento real es otra cosa. Eso es lo que hago con equipos de SaaS B2B:
 
-| | Esta plantilla | Con Athenas |
+| | Esta plantilla | Conmigo |
 | --- | :---: | :---: |
 | Los seis apartados, las reglas, el ejemplo y los comandos | ✓ | ✓ |
 | Cerebro completo: producto, precios, canales, objetivos, ganado y perdido | | ✓ |
