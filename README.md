@@ -60,7 +60,7 @@ Cada apartado de `cerebro/` trae ya su página vacía, con la forma que debe ten
 
 ### Tutorial paso a paso
 
-La guía completa, rellenando el cerebro de una empresa real como ejemplo, está en mi Substack: [ENLACE AL POST]. Vídeo en YouTube: próximamente.
+La guía completa, rellenando el cerebro de una empresa real como ejemplo, sale pronto en mi Substack, con vídeo en YouTube. Enlazaré los dos aquí.
 
 ### Los comandos
 
