@@ -1,0 +1,108 @@
+![Marketing Engineering · repo base para equipos in-house](.github/banner.png)
+
+# Marketing Engineering · repo base para equipos in-house
+
+**Tu equipo de marketing ya usa Claude. El problema es que cada conversación empieza de cero.** Le vuelves a explicar qué vendes, a quién, contra quién compites y cómo habláis. Y aun así, la landing dice una cosa, el post de LinkedIn otra y la secuencia de outbound una tercera.
+
+Este repo lo arregla. Es la estructura que le da a Claude el contexto de tu empresa **antes** de que escriba nada: lo rellenas una vez, lo mantienes vivo y, a partir de ahí, todo lo que sale suena a la misma empresa y dice lo mismo.
+
+En español, pensado para SaaS B2B de España y Latinoamérica. No hace falta saber programar.
+
+**[→ Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)** &nbsp;·&nbsp; **[Hablar conmigo (30 min)](https://calendly.com/gerardocolindres/product-marketing)**
+
+---
+
+## Qué consigues
+
+- **Contexto que no se pierde.** Cliente ideal, competencia, posicionamiento, mensajes y voz en seis páginas que Claude lee siempre primero.
+- **Nada inventado.** Una regla de la casa obliga a poner la fuente de cada dato y a marcar lo supuesto como `[INFERIDO]`. Se acabaron las cifras que nadie sabe de dónde salen.
+- **Criterio, no solo carpetas.** Cada apartado dice qué va dentro y cuándo está listo. Por ejemplo: el cliente ideal compara lo que cree el equipo con lo que dicen tus datos, y la competencia incluye siempre "no hacer nada".
+- **Comandos listos.** Escribe `/empezar` en Claude Code y te guía para rellenar tu cerebro, pregunta a pregunta.
+
+---
+
+## Instálalo en un minuto
+
+**Opción A · Con GitHub (recomendada).** Pulsa **[Usar esta plantilla](https://github.com/new?template_name=marketing-engineering&template_owner=gerardocolindresx)**, créalo como repositorio **privado** y ábrelo en Claude Code. O desde la terminal:
+
+```bash
+gh repo create mi-marketing --template gerardocolindresx/marketing-engineering --private --clone
+cd mi-marketing && claude
+```
+
+**Opción B · Sin GitHub.** Descarga el ZIP (botón verde *Code → Download ZIP*), descomprímelo y ábrelo en Claude Code o en la app de escritorio de Claude.
+
+**Opción C · En un Proyecto de claude.ai.** Crea un Proyecto, sube `CLAUDE.md`, `reglas/` y `cerebro/` como conocimiento del proyecto, y pega los prompts de `prompts/` cuando los necesites.
+
+Después, escribe **`/empezar`**.
+
+---
+
+## Qué hay dentro
+
+```
+marketing-engineering/
+├── cerebro/       lo que Claude lee primero: empresa, cliente ideal, competencia,
+│                  posicionamiento, mensajes y voz
+├── trabajo/       lo que produces, una carpeta por canal: contenido, web, linkedin,
+│                  outbound, ventas y lanzamientos
+├── reglas/        las tres reglas de la casa
+├── prompts/       los mismos comandos, para pegar en cualquier chat de Claude
+├── ejemplo/       Nubeturnos, una empresa inventada ya rellena. Léela y bórrala
+└── .claude/
+    └── commands/  /empezar, /cliente-ideal, /competencia, /revisar-cerebro
+```
+
+**La idea:** `cerebro/` se escribe una vez y se mantiene al día. `trabajo/` es donde se produce. Como Claude lee el cerebro antes de escribir, todo sale con el mismo criterio.
+
+### Los comandos
+
+| Comando | Qué hace |
+| --- | --- |
+| `/empezar` | Te enseña el repo y rellena contigo el apartado de empresa |
+| `/cliente-ideal` | Separa lo que cree el equipo de lo que dicen tus datos y deja un perfil con filtros que outbound puede usar tal cual |
+| `/competencia` | Propone la lista desde quien compra (incluido "no hacer nada"), espera tu aprobación y estudia a los principales |
+| `/revisar-cerebro` | Una vez al mes: qué está caducado, qué se contradice y los tres datos más dudosos |
+
+---
+
+## Las tres reglas de la casa
+
+Lo que convierte una carpeta de documentos en un cerebro fiable:
+
+1. **Todo dato lleva fuente.** Lo que no la tiene se marca `[INFERIDO]`. Nunca se inventan cifras, clientes ni citas.
+2. **Aprobado no es validado.** Que una persona dé algo por bueno para trabajar no es lo mismo que lo confirmen los datos. Cada página dice en cuál de los dos está.
+3. **Nadie aprueba lo suyo.** Claude propone; una persona del equipo aprueba, y queda escrito quién y cuándo.
+
+Completas en [`reglas/reglas-de-la-casa.md`](reglas/reglas-de-la-casa.md).
+
+---
+
+## La plantilla es gratis. Montarlo con tus datos reales es lo que hago yo.
+
+Este repo es la estructura y el método. Rellenarlo con lo que de verdad pasa en tu empresa (CRM, facturación, llamadas, reseñas) y ponerlo a trabajar en un lanzamiento real es otra cosa. Eso es lo que hago con **Athenas**, mi sistema de growth para SaaS B2B:
+
+| | Esta plantilla | Con Athenas |
+| --- | :---: | :---: |
+| Los seis apartados, las reglas, el ejemplo y los comandos | ✓ | ✓ |
+| Cerebro completo: producto, precios, canales, objetivos, ganado y perdido | | ✓ |
+| Cliente ideal sacado de tu CRM y tu facturación, no solo de lo que cree el equipo | | ✓ |
+| Agentes que leen el cerebro y preparan outbound, contenido y lanzamientos | | ✓ |
+| Revisión mensual: qué cambió y qué dato está en duda | | ✓ |
+| Un primer lanzamiento hecho con tu cerebro, de principio a fin | | ✓ |
+
+**[Reserva 30 minutos conmigo →](https://calendly.com/gerardocolindres/product-marketing)** Miramos tu caso y te digo si tiene sentido montarlo juntos.
+
+---
+
+## Mantenerlo vivo
+
+- Cada apartado tiene un dueño en el equipo.
+- Se actualiza cuando cambia algo real: un competidor nuevo, un cambio de precio, un segmento nuevo, una venta perdida que se repite.
+- Cada página lleva su fecha de revisión. Una vez al mes, `/revisar-cerebro`.
+
+---
+
+Hecho por **Gerardo Colindres**, growth y product marketing para SaaS B2B. **[Agenda una llamada](https://calendly.com/gerardocolindres/product-marketing)**.
+
+Licencia MIT: cópialo, cámbialo y úsalo con tus clientes.
