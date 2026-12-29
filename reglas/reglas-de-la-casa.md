@@ -34,6 +34,8 @@ Se trabaja con lo aprobado, aunque no esté validado: si se exigiera validarlo t
 
 Claude propone y una persona aprueba. Quien escribe una página no la aprueba. La aprobación queda escrita en la cabecera de la página: quién, cuándo y hasta cuándo vale (fecha de revisión).
 
+Si trabajas solo, apruebas tú lo que ha escrito la IA. Léelo antes entero y apunta tu nombre y la fecha.
+
 Si alguien cambia el contenido de una página aprobada, vuelve a estar propuesta.
 
 ## Cabecera de cada página del cerebro
