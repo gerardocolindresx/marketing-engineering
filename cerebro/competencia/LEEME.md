@@ -18,6 +18,6 @@ Con qué te compara quien compra. Se mira desde el comprador, no desde lo que te
 Si investigas un competidor a fondo, guárdalo aparte: `2026-12-competidor-nombre.md`.
 
 **Está lista cuando** la lista está aprobada y los principales tienen fecha de revisión (cada tres meses).
-
-Comando para rellenarla: `/competencia` (o el prompt [`../../prompts/02-competencia.md`](../../prompts/02-competencia.md))
 Plantilla para rellenar: [`competencia.md`](competencia.md). Empieza con `Estado: pendiente`.
+
+Skill para rellenarla: `/competencia`

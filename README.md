@@ -17,7 +17,8 @@ En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **C
 - **Contexto que no se pierde.** Cliente ideal, competencia, posicionamiento, mensajes y voz en seis páginas que Claude lee siempre primero.
 - **Nada inventado.** Una regla de la casa obliga a poner la fuente de cada dato y a marcar lo supuesto como `[INFERIDO]`. Se acabaron las cifras que nadie sabe de dónde salen.
 - **Criterio, no solo carpetas.** Cada apartado dice qué va dentro y cuándo está listo. Por ejemplo: el cliente ideal compara lo que cree el equipo con lo que dicen tus datos, y la competencia incluye siempre "no hacer nada".
-- **Comandos listos.** Escribe `/empezar` en Claude Code o Cursor y te guía para rellenar tu cerebro, pregunta a pregunta.
+- **Diez skills listas.** Una por carpeta del cerebro y cuatro para trabajar con él. Escribe `/empezar` y te guía, pregunta a pregunta.
+- **Agentes con el mismo contexto.** Cuatro agentes que leen el mismo cerebro que tu equipo y se paran para que decidas tú.
 
 ---
 
@@ -34,7 +35,7 @@ cd mi-marketing && claude
 
 **Opción C · En un Proyecto de claude.ai.** Crea un Proyecto, sube `CLAUDE.md`, `reglas/` y `cerebro/` como conocimiento del proyecto, y pega los prompts de `prompts/` cuando los necesites.
 
-Después, escribe **`/empezar`** (en Claude Code o Cursor). En Codex o Grok Build, pide: *"Sigue el prompt de `.claude/commands/empezar.md`"*.
+Después, escribe **`/empezar`** en Claude Code o Cursor. En Codex o Grok Build, pide: *"Usa la skill empezar"* o *"Sigue `prompts/empezar.md`"*.
 
 ---
 
@@ -47,11 +48,12 @@ marketing-engineering/
 ├── trabajo/       lo que produces, una carpeta por canal: contenido, web, linkedin,
 │                  outbound, ventas y lanzamientos
 ├── reglas/        las tres reglas de la casa
-├── prompts/       los mismos comandos, para pegar en cualquier chat de Claude
+├── agentes/       un archivo por agente: qué lee, qué hace y dónde se para
+├── prompts/       las mismas skills, para pegar en cualquier chat
 ├── CLAUDE.md      instrucciones para Claude Code
 ├── AGENTS.md      las mismas, para Codex, Cursor y Grok Build
-├── .claude/commands/   /empezar, /cliente-ideal, /competencia, /revisar-cerebro
-└── .cursor/commands/   los mismos comandos, en Cursor
+├── .claude/       skills y agentes, donde los busca Claude Code (Cursor lee las skills)
+└── .agents/       las mismas skills, donde las busca Codex
 ```
 
 **La idea:** `cerebro/` se escribe una vez y se mantiene al día. `trabajo/` es donde se produce. Como Claude lee el cerebro antes de escribir, todo sale con el mismo criterio.
@@ -62,14 +64,24 @@ Cada apartado de `cerebro/` trae ya su página vacía, con la forma que debe ten
 
 La guía completa, rellenando el cerebro de una empresa real como ejemplo, sale pronto en mi Substack, con vídeo en YouTube. Enlazaré los dos aquí.
 
-### Los comandos
+### Las skills
 
-| Comando | Qué hace |
-| --- | --- |
-| `/empezar` | Te enseña el repo y rellena contigo el apartado de empresa |
-| `/cliente-ideal` | Separa lo que cree el equipo de lo que dicen tus datos y deja un perfil con filtros que outbound puede usar tal cual |
-| `/competencia` | Propone la lista desde quien compra (incluido "no hacer nada"), espera tu aprobación y estudia a los principales |
-| `/revisar-cerebro` | Una vez al mes: qué está caducado, qué se contradice y los tres datos más dudosos |
+| Skill | Qué hace | Dónde lo guarda |
+| --- | --- | --- |
+| `/empezar` | Te enseña la carpeta y completa contigo la página de empresa | `cerebro/empresa` |
+| `/cliente-ideal` | Compara lo que cree el equipo con lo que dicen tus datos | `cerebro/cliente-ideal` |
+| `/competencia` | Propone la lista de competidores, incluido no hacer nada, y estudia los principales | `cerebro/competencia` |
+| `/posicionamiento` | Decide en qué ganas frente a cada alternativa y con qué prueba | `cerebro/posicionamiento` |
+| `/mensajes` | Escribe la promesa, los pilares y las respuestas a las objeciones | `cerebro/mensajes` |
+| `/voz` | Saca cómo suenas de tus propios textos | `cerebro/voz` |
+| `/montar-flujo` | Prepara el plan de tu primer flujo con tus datos y espera tu visto bueno | `trabajo/mi-flujo.md` |
+| `/medir` | Comprueba con tus datos si el flujo ahorra trabajo y apunta lo que decidas | `trabajo/medidas.md` |
+| `/rutina` | Lo convierte en una rutina semanal y propone la siguiente tarea | `trabajo/rutina.md` |
+| `/revisar-cerebro` | Una vez al mes: qué está caducado, qué se contradice y qué dato es dudoso | todo el cerebro |
+
+### Los agentes
+
+Analítica, captación, contenido y anuncios. Empieza por uno: [`agentes/LEEME.md`](agentes/LEEME.md) explica cómo.
 
 ---
 
@@ -91,10 +103,10 @@ Este repo es la estructura y el método. Rellenarlo con lo que de verdad pasa en
 
 | | Esta plantilla | Conmigo |
 | --- | :---: | :---: |
-| Los seis apartados con su plantilla, las reglas y los comandos | ✓ | ✓ |
+| Los seis apartados con su plantilla, las reglas, las skills y los agentes de partida | ✓ | ✓ |
 | Cerebro completo: producto, precios, canales, objetivos, ganado y perdido | | ✓ |
 | Cliente ideal sacado de tu CRM y tu facturación, no solo de lo que cree el equipo | | ✓ |
-| Agentes que leen el cerebro y preparan outbound, contenido y lanzamientos | | ✓ |
+| Agentes conectados a tus herramientas que preparan outbound, contenido y lanzamientos | | ✓ |
 | Revisión mensual: qué cambió y qué dato está en duda | | ✓ |
 | Un primer lanzamiento hecho con tu cerebro, de principio a fin | | ✓ |
 

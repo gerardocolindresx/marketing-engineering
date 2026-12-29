@@ -14,3 +14,5 @@ La empresa en cinco líneas: qué vende, a quién, en qué fase está, cuál es 
 **Está lista cuando** cabe en una pantalla y dirección la ha aprobado.
 
 Plantilla para rellenar: [`empresa.md`](empresa.md). Empieza con `Estado: pendiente`.
+
+Skill para rellenarla: `/empezar`

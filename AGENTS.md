@@ -24,4 +24,6 @@ Es el espacio de marketing y growth de una sola empresa. Lee este archivo primer
 - `cerebro/`: lo que es verdad sobre la empresa
 - `trabajo/`: lo que se produce
 - `reglas/`: las reglas de la casa
-- `prompts/`: prompts para rellenar y revisar el cerebro. En Cursor son también comandos (`.cursor/commands/`): /empezar, /cliente-ideal, /competencia y /revisar-cerebro. En Codex o Grok Build, pide "usa el prompt de prompts/01-cliente-ideal.md".
+- `agentes/`: un archivo por agente, con qué lee, qué hace y dónde se para
+- `skills`: los pasos de cada tarea del cerebro y de los flujos: /empezar, /cliente-ideal, /competencia, /posicionamiento, /mensajes, /voz, /montar-flujo, /medir, /rutina y /revisar-cerebro. Están en `.claude/skills/` y, para Codex, en `.agents/skills/`
+- `prompts/`: los mismos textos, para pegar en cualquier chat
