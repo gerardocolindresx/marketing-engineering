@@ -17,7 +17,7 @@ En español, pensado para SaaS B2B de España y Latinoamérica. Funciona con **C
 - **Contexto que no se pierde.** Cliente ideal, competencia, posicionamiento, mensajes y voz en seis páginas que Claude lee siempre primero.
 - **Nada inventado.** Una regla de la casa obliga a poner la fuente de cada dato y a marcar lo supuesto como `[INFERIDO]`. Se acabaron las cifras que nadie sabe de dónde salen.
 - **Criterio, no solo carpetas.** Cada apartado dice qué va dentro y cuándo está listo. Por ejemplo: el cliente ideal compara lo que cree el equipo con lo que dicen tus datos, y la competencia incluye siempre "no hacer nada".
-- **Diez skills listas.** Una por carpeta del cerebro y cuatro para trabajar con él. Escribe `/empezar` y te guía, pregunta a pregunta.
+- **Once skills listas.** Una para ponerlo en marcha, seis para el cerebro y cuatro para trabajar con él. Escribe «instala el kit» y te guía.
 - **Agentes con el mismo contexto.** Cuatro agentes que leen el mismo cerebro que tu equipo y se paran para que decidas tú.
 
 ---
@@ -35,7 +35,7 @@ cd mi-marketing && claude
 
 **Opción C · En un Proyecto de claude.ai.** Crea un Proyecto, sube `CLAUDE.md`, `reglas/` y `cerebro/` como conocimiento del proyecto, y pega los prompts de `prompts/` cuando los necesites.
 
-Después, escribe **`/empezar`** en Claude Code o Cursor. En Codex o Grok Build, pide: *"Usa la skill empezar"* o *"Sigue `prompts/empezar.md`"*.
+Después, escribe **«instala el kit»** en Claude Code, Codex, Cursor o Grok Build. Te pregunta qué puede mirar, te enseña un mapa de lo que ya sabe de tu empresa y hace una primera tarea. Luego sigue con `/empezar`.
 
 ---
 
@@ -68,6 +68,7 @@ La guía completa, rellenando el cerebro de una empresa real como ejemplo, sale 
 
 | Skill | Qué hace | Dónde lo guarda |
 | --- | --- | --- |
+| `/instalar` | Revisa lo que tu IA y tus documentos ya saben, te enseña un mapa y hace una primera tarea | `trabajo/mapa-de-partida.md` |
 | `/empezar` | Te enseña la carpeta y completa contigo la página de empresa | `cerebro/empresa` |
 | `/cliente-ideal` | Compara lo que cree el equipo con lo que dicen tus datos | `cerebro/cliente-ideal` |
 | `/competencia` | Propone la lista de competidores, incluido no hacer nada, y estudia los principales | `cerebro/competencia` |

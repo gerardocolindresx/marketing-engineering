@@ -4,6 +4,10 @@
 
 Es el espacio de marketing y growth de una sola empresa. Lee este archivo primero.
 
+Si te piden «instala el kit», sigue los pasos de `.claude/skills/instalar/SKILL.md`.
+
+Si piden una skill que no sale en la lista de comandos, lee su archivo en `.claude/skills/` y sigue sus pasos en la misma conversación. No pidas abrir otra sesión.
+
 ## Antes de escribir nada
 
 1. Lee lo que toque de `cerebro/`: como mínimo `empresa/`, `cliente-ideal/`, `posicionamiento/` y `mensajes/`, y además `voz/` para todo lo que se publique.
@@ -25,5 +29,5 @@ Es el espacio de marketing y growth de una sola empresa. Lee este archivo primer
 - `trabajo/`: lo que se produce
 - `reglas/`: las reglas de la casa
 - `agentes/`: un archivo por agente, con qué lee, qué hace y dónde se para
-- `skills`: los pasos de cada tarea del cerebro y de los flujos: /empezar, /cliente-ideal, /competencia, /posicionamiento, /mensajes, /voz, /montar-flujo, /medir, /rutina y /revisar-cerebro. Están en `.claude/skills/` y, para Codex, en `.agents/skills/`
+- `skills`: los pasos de cada tarea del cerebro y de los flujos: /instalar, /empezar, /cliente-ideal, /competencia, /posicionamiento, /mensajes, /voz, /montar-flujo, /medir, /rutina y /revisar-cerebro. Están en `.claude/skills/` y, para Codex, en `.agents/skills/`
 - `prompts/`: los mismos textos, para pegar en cualquier chat
